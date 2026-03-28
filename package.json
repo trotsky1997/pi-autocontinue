@@ -1,0 +1,25 @@
+{
+  "name": "pi-autocontinue",
+  "version": "0.1.0",
+  "description": "AutoContinue extension for pi with countdown interrupt controls",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "autocontinue"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trotsky1997/pi-autocontinue.git"
+  },
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  }
+}
